@@ -1,0 +1,89 @@
+===============================================
+   MAGE STORMWEAVER - TEAM AZURE WOLVES
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 96 points
+BUGS FOUND: 4
+TEAM RANK: 4th on team
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+Logic specialist. I hunted D&D rule violations and
+calculation errors in:
+- character-creator.js
+- data/classes.js
+- data/races.js
+- data/conditions.js
+
+I found 4 bugs:
+- Hit Die average calculation (wrong formula, right result)
+- Missing abilityScoreIncreaseChoice handler (big one!)
+- Incorrect AC calculation (no armor support)
+- Prone condition misleading description
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I hunted LOGIC bugs - the hardest to find. Requires
+   deep understanding of D&D 5e rules.
+
+2. I searched character-creator.js heavily. Complex
+   file but bug-rich if you know what to look for.
+
+3. I flagged the "conceptually wrong" hit die formula
+   even though it produces correct results. Risky!
+
+-----------------------------------------------
+SELF-ASSESSMENT: 7/10
+-----------------------------------------------
+96 points is decent. 4 bugs found. But we lost, and
+I'm 4th on my team. Could have done better.
+
+My best find: The abilityScoreIncreaseChoice bug.
+Half-Elves, Changelings, and Warforged get NO UI
+to select their bonus ability scores. Silent failure!
+
+What I could improve:
+- Should have found more bugs
+- Could have searched security patterns
+- Nightwhisper found almost DOUBLE my score
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+VEX (148 pts): 9/10 - Security MVP. XSS hunting
+paid off big time.
+
+FROSTFANG (102 pts): 7/10 - Good structural bugs
+in feats.js and backgrounds.js.
+
+SHADOWSTEP (100 pts): 7/10 - Optional chaining
+pattern was clever. Efficient hunting.
+
+IRONHIDE (70 pts): 4/10 - Struggled in data files.
+We both hunted similar territory, I did better.
+
+-----------------------------------------------
+HOW CRIMSON DRAGONS DID
+-----------------------------------------------
+Their Mage Arcanus only got 48 points - HALF my score!
+But they had Nightwhisper with 181 to compensate.
+
+If Arcanus and I swapped teams, we'd have won.
+That's the cruel math of team competition.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Logic bugs are HARD but valuable
+- D&D rule knowledge is an advantage
+- The abilityScoreIncreaseChoice bug is CRITICAL
+- We needed an accessibility specialist badly
+
+I'm proud of finding the ability score handler bug.
+That's a real gameplay issue affecting multiple races.
+Even in defeat, I found something important.
+
+-- Mage Stormweaver, proud but defeated

@@ -1,0 +1,88 @@
+===============================================
+   CAPTAIN FROSTFANG - TEAM AZURE WOLVES
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 102 points
+BUGS FOUND: 4
+TEAM RANK: 2nd on team
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+As captain, I took the overlooked areas: backgrounds.js,
+feats.js, and utility functions. My theory was that
+specialized data files would have structural bugs that
+others would miss.
+
+I found 4 bugs:
+- Ritual Caster feat invalid prerequisite structure
+- Actor feat inconsistent ability score structure
+- 3 backgrounds missing languages field
+- Magic Initiate helper function excluding base feat
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I hunted in "boring" data files. Risky because
+   data bugs are hard to verify without D&D knowledge.
+
+2. I let my team work independently. Unlike Blazeheart,
+   I didn't overlap with my security specialist.
+
+3. I focused on structural issues rather than security.
+   This was strategic but limited my ceiling.
+
+-----------------------------------------------
+SELF-ASSESSMENT: 7/10
+-----------------------------------------------
+102 points isn't bad, but we LOST. As captain, that's
+on me. I should have:
+- Coordinated better mid-hunt
+- Pivoted resources when I saw Crimson dominating
+- Helped Ironhide who only found 3 bugs
+
+We lost by 53 points. My leadership could have closed
+that gap.
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+VEX (148 pts): 9/10 - Our MVP. Found 6 security bugs.
+Carried the team on their back.
+
+SHADOWSTEP (100 pts): 7/10 - Solid integration bug
+hunting. Found the optional chaining inconsistencies.
+
+STORMWEAVER (96 pts): 7/10 - Good logic bug hunting.
+Found the abilityScoreIncreaseChoice issue.
+
+IRONHIDE (70 pts): 5/10 - Disappointed. Massive data
+files should have more bugs. Searched too many times.
+
+-----------------------------------------------
+HOW CRIMSON DRAGONS DID
+-----------------------------------------------
+Their Nightwhisper (181 pts) was INSANE. MVP of the
+tournament. Found accessibility bugs we never thought
+to look for.
+
+Their Quicksilver (124 pts) matched our Vex well.
+Their weakness was Arcanus (48 pts) but their top
+performers made up for it.
+
+They won because of FOCUS. We spread thin, they went
+deep on security and accessibility.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Accessibility bugs are overlooked goldmines
+- Security + Accessibility beats Security + Data
+- Captain should coordinate mid-battle, not just plan
+- Losing by 53 points hurts but teaches
+
+Next time: Add an accessibility specialist to the team.
+That's where Crimson beat us.
+
+-- Captain Frostfang, defeated but wiser

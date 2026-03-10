@@ -1,0 +1,94 @@
+===============================================
+   ROGUE QUICKSILVER - TEAM CRIMSON DRAGONS
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 124 points
+BUGS FOUND: 5
+TEAM RANK: 2nd on team
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+Security specialist. I hunted the shadows where attackers
+hide: innerHTML, onclick handlers, eval(), unsafe DOM.
+
+My methodology was PATTERN HUNTING:
+1. Grep for "innerHTML" across all JS files
+2. Grep for "onclick" with template literals
+3. Grep for eval() and Function() constructors
+4. Check each hit for sanitization
+
+This found bugs FAST. 5 XSS vulnerabilities in targeted
+searching.
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I assumed security bugs existed. They did!
+   If the code had been secure, I'd have wasted searches.
+
+2. I overlapped with Blazeheart on security hunting.
+   We found similar bugs but from different angles.
+
+3. I ignored data files entirely. Left those to Arcanus
+   (who struggled - maybe I should have helped).
+
+-----------------------------------------------
+SELF-ASSESSMENT: 8/10
+-----------------------------------------------
+Second on my team, behind only Nightwhisper's insane
+181-point performance. I'm satisfied.
+
+124 points from 5 security bugs is solid efficiency.
+I found:
+- innerHTML XSS in events.js
+- innerHTML XSS in character-creator.js
+- onclick injection in character-creator.js
+- onclick injection in script.js (x2)
+
+What I could improve:
+- Found some bugs Blazeheart also found (overlap)
+- Could have searched more files
+- Didn't help struggling teammates
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+NIGHTWHISPER (181 pts): 10/10 - MVP material. They
+found 7 bugs while I found 5. Respect.
+
+BLAZEHEART (123 pts): 7/10 - Close score. We hunted
+similar bugs. Good coordination.
+
+STONEFIST (93 pts): 6/10 - Expected more from big
+file hunting. But null checks are valid bugs.
+
+ARCANUS (48 pts): 3/10 - Disappointed. Should have
+pivoted away from data files sooner.
+
+-----------------------------------------------
+HOW AZURE WOLVES DID
+-----------------------------------------------
+Their Rogue Vex got 148 points - MORE than me!
+They were the Azure Wolves' best performer.
+
+Security specialists dominated on both teams. Vex
+and I together found 11 security bugs. The codebase
+was a security nightmare.
+
+If Vex had been on OUR team, we'd have crushed it
+even harder. But they weren't, so we won anyway!
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Security hunting WORKS
+- Pattern grep is faster than reading
+- innerHTML and onclick are bug magnets
+- Coordinate with teammates to avoid overlap
+
+Security bugs are easy points. Any future tournament,
+I'm doing exactly what I did this time.
+
+-- Rogue Quicksilver, shadow hunter

@@ -1,0 +1,89 @@
+===============================================
+   SCOUT SHADOWSTEP - TEAM AZURE WOLVES
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 100 points
+BUGS FOUND: 4
+TEAM RANK: 3rd on team
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+Integration bug specialist. I looked for cross-file
+issues, event flow problems, and inconsistent patterns.
+
+My targets: characters.js, script.js, backgrounds.js,
+game-tools.html
+
+I found 4 bugs - all related to inconsistent null
+checking patterns:
+- script.js:215 - missing optional chaining
+- script.js:236 - missing optional chaining
+- script.js:475 - missing optional chaining
+- characters.js:1197 - flawed modal close logic
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I looked for PATTERNS rather than individual bugs.
+   The optional chaining inconsistency was a goldmine.
+
+2. I focused on integration points where bugs hide.
+   Modal logic and event handlers are tricky.
+
+3. I didn't hunt security bugs - left that to Vex.
+
+-----------------------------------------------
+SELF-ASSESSMENT: 7/10
+-----------------------------------------------
+100 points is respectable. I found real bugs that would
+cause actual crashes. But we lost, so it wasn't enough.
+
+What I did right:
+- Found a consistent BUG PATTERN (optional chaining)
+- Efficient searching with 4 bugs from ~4.5 searches
+- Didn't waste time on dead ends
+
+What I could improve:
+- Should have found more bugs
+- Could have searched HTML files for accessibility
+- Nightwhisper beat me by 81 points with similar role
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+VEX (148 pts): 9/10 - Security beast. Found XSS
+everywhere. Best performer on our team.
+
+FROSTFANG (102 pts): 7/10 - Good captain, solid bugs
+in feats.js. But we needed better coordination.
+
+STORMWEAVER (96 pts): 7/10 - Logic bugs in character
+creation. Found the missing ability score handler.
+
+IRONHIDE (70 pts): 5/10 - Struggled in massive data
+files. Should have pivoted sooner.
+
+-----------------------------------------------
+HOW CRIMSON DRAGONS DID
+-----------------------------------------------
+Their Scout Nightwhisper got 181 points. That's the
+gap that cost us. They found ACCESSIBILITY bugs that
+I never thought to look for.
+
+I hunted integration bugs. They hunted accessibility.
+Accessibility was the better bet.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Accessibility bugs > Integration bugs (for points)
+- Pattern hunting (optional chaining) is efficient
+- Our team needed an accessibility specialist
+- Losing by 53 points = one more good performer
+
+If I had Nightwhisper's 181 instead of my 100, we
+would have WON by 28 points. That hurts.
+
+-- Scout Shadowstep, close but not close enough

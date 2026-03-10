@@ -1,0 +1,97 @@
+===============================================
+      ROGUE VEX - TEAM AZURE WOLVES
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 148 points
+BUGS FOUND: 6
+TEAM RANK: 1st on team (TEAM MVP!)
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+Security specialist. I hunted the dark corners:
+- XSS via innerHTML
+- onclick injection
+- Event handler manipulation
+- Input validation failures
+
+My targets: All HTML files, multiplayer.js, pdf-export.js,
+events.js
+
+I found 6 bugs:
+- events.js:645 - innerHTML XSS
+- combat.html:1461 - onclick injection
+- combat.html:1468 - onchange injection
+- combat.html:1480 - escapeHtml bypass
+- session.html:880 - template injection
+- events.js:459 - localStorage XSS vector
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I bet HEAVILY on security bugs existing. They did!
+   6 XSS/injection bugs across multiple files.
+
+2. I searched HTML files deeply. Most hunters ignore
+   HTML for JS, but event handlers are in HTML too.
+
+3. I looked for escapeHtml BYPASS patterns. Even when
+   devs try to sanitize, they often miss edge cases.
+
+-----------------------------------------------
+SELF-ASSESSMENT: 9/10
+-----------------------------------------------
+148 points. 6 bugs. TEAM MVP. I carried the Wolves.
+
+Why not 10/10? Because WE LOST. Individual glory means
+nothing when your team falls short.
+
+148 points but we lost by 53. If I had found 3 more
+bugs, we'd have tied. 4 more and we'd have won.
+
+I did my job. My team needed more from others.
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+FROSTFANG (102 pts): 6/10 - Good captain, but should
+have coordinated mid-hunt. We needed adjustments.
+
+SHADOWSTEP (100 pts): 6/10 - Solid but not spectacular.
+Optional chaining bugs are valid but not enough.
+
+STORMWEAVER (96 pts): 6/10 - Logic bugs are hard. They
+found important D&D rule violations.
+
+IRONHIDE (70 pts): 4/10 - Our weak link. 8 searches
+for 3 bugs killed our efficiency.
+
+-----------------------------------------------
+HOW CRIMSON DRAGONS DID
+-----------------------------------------------
+Their Rogue Quicksilver got 124 points - LESS than me!
+I beat my counterpart. But it didn't matter.
+
+Their Nightwhisper (181 pts) was the difference.
+ACCESSIBILITY BUGS. We didn't have anyone hunting those.
+
+Quicksilver + Blazeheart (124 + 123 = 247) vs me (148).
+Their security hunting was distributed, mine was solo.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Security hunting WORKS (6 bugs!)
+- I beat my counterpart but still lost
+- Team composition matters more than individual skill
+- We needed an accessibility hunter like Nightwhisper
+
+The gap wasn't security (I won that). The gap was
+accessibility. Nightwhisper's 181 points came from
+bugs NOBODY on Azure was hunting.
+
+Next tournament: Add an accessibility specialist.
+That's non-negotiable.
+
+-- Rogue Vex, MVP of a losing team

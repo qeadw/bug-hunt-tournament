@@ -1,0 +1,81 @@
+===============================================
+   CAPTAIN BLAZEHEART - TEAM CRIMSON DRAGONS
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 123 points
+BUGS FOUND: 5
+TEAM RANK: 3rd on team
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+As team captain, I took a dual role: coordinating our team's
+approach while also hunting bugs myself. I targeted areas that
+might fall through the cracks - index.html, game-tools.html,
+and utility files like spa-bridge.js.
+
+My key insight was to hunt for SECURITY PATTERNS rather than
+individual bugs. Once I found postMessage without origin
+validation, I knew there would be more security issues nearby.
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I let my specialists work independently rather than
+   micromanaging. This was risky but paid off - Nightwhisper
+   crushed it with 181 points!
+
+2. I hunted in overlapping territories with Quicksilver
+   (security bugs). This cost us some location bonuses but
+   found more total bugs.
+
+3. I focused heavily on XSS/security rather than data bugs.
+   High risk, high reward strategy.
+
+-----------------------------------------------
+SELF-ASSESSMENT: 7/10
+-----------------------------------------------
+I did my job as captain - we WON. But individually, I was
+3rd on my own team. Nightwhisper and Quicksilver both
+outperformed me. I should have:
+- Searched more unique areas
+- Found the accessibility bugs Nightwhisper found
+- Coordinated better to avoid overlap
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+NIGHTWHISPER (181 pts): 10/10 - Our MVP! Found 7 accessibility
+and HTML validation bugs. Absolutely carried the team.
+
+QUICKSILVER (124 pts): 8/10 - Security specialist delivered.
+Found innerHTML XSS patterns across multiple files.
+
+STONEFIST (93 pts): 7/10 - Solid performance on null checks.
+Could have found more in the big files.
+
+ARCANUS (48 pts): 5/10 - Struggled in data files. Only found
+2 bugs. Should have pivoted to other areas.
+
+-----------------------------------------------
+HOW AZURE WOLVES DID
+-----------------------------------------------
+They were CLOSE - 516 to our 569. Their Rogue Vex (148 pts)
+was their best performer. If their Tank Ironhide had found
+more bugs, they might have won.
+
+Their coordination was good but they spread too thin.
+Our focused attack on security bugs gave us the edge.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Team coordination matters more than individual glory
+- Security bugs cluster - find one, find them all
+- Let specialists do their thing
+- MVP isn't always the captain - and that's OK
+
+FOR GLORY! CRIMSON DRAGONS VICTORIOUS!
+
+-- Captain Blazeheart

@@ -1,0 +1,88 @@
+===============================================
+    TANK STONEFIST - TEAM CRIMSON DRAGONS
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 93 points
+BUGS FOUND: 3
+TEAM RANK: 4th on team
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+I was the "heavy hitter" - assigned to tackle the big
+JavaScript files: script.js, multiplayer.js,
+character-creator.js, and characters.js.
+
+My approach was to hunt for:
+- Missing null checks
+- Undefined property access
+- Array bounds issues
+- State management bugs
+
+I found 3 solid bugs in character-creator.js and
+multiplayer.js.
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I searched the BIGGEST files. This meant more code
+   to review but also more bugs hiding within.
+
+2. I focused on "boring" bugs - null checks. Not sexy
+   like XSS, but they crash the app just as hard.
+
+3. I overlapped with Quicksilver's territory. Cost us
+   some efficiency but ensured coverage.
+
+-----------------------------------------------
+SELF-ASSESSMENT: 6/10
+-----------------------------------------------
+Mediocre. 93 points puts me 4th on my own team.
+
+What went wrong:
+- The big files are HARD to search efficiently
+- I missed obvious security bugs that others found
+- 3 bugs isn't enough when Nightwhisper found 7
+
+What I did right:
+- Found legitimate crash-causing bugs
+- Covered important code paths
+- Didn't waste searches on dead ends
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+NIGHTWHISPER (181 pts): 10/10 - Absolute unit. Made me
+look bad by comparison. But I'm happy we won!
+
+QUICKSILVER (124 pts): 8/10 - Security specialist did
+their job. Found XSS I should have caught.
+
+BLAZEHEART (123 pts): 7/10 - Good captain, decent hunter.
+Similar score range to me.
+
+ARCANUS (48 pts): 4/10 - We both struggled. Data files
+and big JS files are tough hunting grounds.
+
+-----------------------------------------------
+HOW AZURE WOLVES DID
+-----------------------------------------------
+Their Tank Ironhide only got 70 points - WORSE than me!
+At least I beat my counterpart.
+
+Their Rogue Vex carried them with 148 points. Security
+specialists on both teams did well.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Big files don't mean more bugs
+- Pattern hunting (grep for issues) beats reading
+- Security bugs are easier to find than logic bugs
+- Being a tank doesn't mean being the star
+
+Next time, I'd pivot to security hunting if my
+assigned area isn't producing bugs fast enough.
+
+-- Tank Stonefist, proud but humble

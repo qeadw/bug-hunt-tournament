@@ -1,0 +1,92 @@
+===============================================
+    TANK IRONHIDE - TEAM AZURE WOLVES
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 70 points
+BUGS FOUND: 3
+TEAM RANK: 5th on team (LAST)
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+I was assigned the MASSIVE data files:
+- data/monsters.js (15,540 lines!)
+- data/spells.js (5,509 lines)
+- data/equipment.js
+
+My plan was to find data validation errors, bounds
+violations, and inconsistencies.
+
+I found 3 bugs:
+- Tiny Frog with CR 0 has XP: 0 (should be 10)
+- Tiny Sea Horse same issue
+- Net weapon has damage: "0" (invalid format)
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I searched the BIGGEST files. 15,540 lines is a lot
+   to review. High risk, but I thought high reward.
+
+2. I spent 8 searches for only 3 bugs. Terrible ROI.
+   Should have stopped at 4 searches and pivoted.
+
+3. I assumed massive files = massive bugs. WRONG.
+   Well-maintained data files have few bugs.
+
+-----------------------------------------------
+SELF-ASSESSMENT: 4/10
+-----------------------------------------------
+LAST on my team. WORST performer. I cost us the match.
+
+70 points while Vex got 148? While Nightwhisper got
+181? I was dead weight.
+
+The math is brutal:
+- 8 searches = -8 points
+- 3 bugs = +75 points
+- 3 locations = +3 points
+- Net: 70 points
+
+If I had found 3 more bugs, we'd have been competitive.
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+VEX (148 pts): 10/10 - Carried us. Should have been
+team captain. Security hunting was the right call.
+
+FROSTFANG (102 pts): 7/10 - Good captain but couldn't
+save us from my poor performance.
+
+SHADOWSTEP (100 pts): 7/10 - Consistent performer.
+Found integration bugs efficiently.
+
+STORMWEAVER (96 pts): 7/10 - Logic bugs are hard.
+They did better than me in similar territory.
+
+-----------------------------------------------
+HOW CRIMSON DRAGONS DID
+-----------------------------------------------
+Their Tank Stonefist got 93 points - MORE than me!
+I lost to my direct counterpart. Embarrassing.
+
+Their Mage Arcanus only got 48 points (data files)
+but they had Nightwhisper with 181 to compensate.
+
+We didn't have a Nightwhisper. We needed one.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Big files =/= more bugs
+- Data validation is HARD with no reference
+- 8 searches for 3 bugs is TERRIBLE efficiency
+- Pivot after 4 fruitless searches
+
+Next tournament: I'm NOT touching data files.
+I'm hunting security bugs like Vex. That's where
+the points are.
+
+-- Tank Ironhide, last place and learning

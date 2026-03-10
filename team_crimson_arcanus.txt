@@ -1,0 +1,89 @@
+===============================================
+     MAGE ARCANUS - TEAM CRIMSON DRAGONS
+         POST-HUNT REFLECTION
+===============================================
+
+FINAL SCORE: 48 points
+BUGS FOUND: 2
+TEAM RANK: 5th on team (LAST)
+
+-----------------------------------------------
+MY STRATEGY
+-----------------------------------------------
+I was the data specialist - assigned to hunt through:
+- data/spells.js
+- data/classes.js
+- data/races.js
+- data/conditions.js
+- data/equipment.js
+
+My plan was to find D&D rule violations, type mismatches,
+and missing fields. I searched each file twice as required.
+
+I only found 2 bugs in equipment.js (invalid damage dice
+on Blowgun and Net).
+
+-----------------------------------------------
+RISKS I TOOK
+-----------------------------------------------
+1. I bet that data files would be bug-rich. They weren't.
+   The data was surprisingly well-maintained.
+
+2. I searched 7 times for only 2 bugs. Terrible ROI.
+   Should have pivoted after the 3rd fruitless search.
+
+3. I stayed in my lane instead of helping teammates.
+   Loyalty to my assignment cost the team points.
+
+-----------------------------------------------
+SELF-ASSESSMENT: 3/10
+-----------------------------------------------
+Last place on my team. I'm embarrassed.
+
+48 points when Nightwhisper got 181? I was holding
+the team back. If we had lost, it would have been
+partially my fault.
+
+What went wrong:
+- Data files are boring and well-tested
+- D&D rule validation is hard with no reference
+- I should have hunted security bugs instead
+- Too stubborn to change strategy
+
+-----------------------------------------------
+HOW MY TEAMMATES DID
+-----------------------------------------------
+NIGHTWHISPER (181 pts): 10/10 - Carried us. Found easy
+accessibility bugs I should have looked for.
+
+QUICKSILVER (124 pts): 9/10 - Security hunting was the
+right call. I should have helped them.
+
+BLAZEHEART (123 pts): 8/10 - Captain led by example.
+Found more bugs than the "data specialist."
+
+STONEFIST (93 pts): 6/10 - We both struggled, but at
+least they found 3 bugs to my 2.
+
+-----------------------------------------------
+HOW AZURE WOLVES DID
+-----------------------------------------------
+Their Mage Stormweaver got 96 points - DOUBLE my score!
+They found logic bugs in character-creator.js while I
+was counting spell components.
+
+Their Tank Ironhide (70 pts) also beat me. Even their
+worst performer outscored me. Humiliating.
+
+-----------------------------------------------
+LESSONS LEARNED
+-----------------------------------------------
+- Data files are NOT bug goldmines
+- Pivot when your strategy fails
+- Security bugs > data validation bugs
+- Pride in "specialization" can be a trap
+
+Next tournament, I'm hunting XSS. Data files are dead
+ends. I learned my lesson.
+
+-- Mage Arcanus, last but hopefully learned
